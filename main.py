@@ -9,7 +9,7 @@ import warnings
 warnings.filterwarnings("ignore")
 
 # ===================== CONFIG =====================
-DISCORD_WEBHOOK = "https://discord.com/api/webhooks/1470514225431576621/o-m28ZcIuYEx_DKuCNRPFWktH3vhgTfys0Sex9dOKhSeKH_ET8vG5__kZ9rC6Bk6cIJk"
+DISCORD_WEBHOOK = " PASTE YOUR WEHBOOK URL"
 SCAN_DELAY = 0.25
 MAX_ALERTS = 5
 
