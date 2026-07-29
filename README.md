@@ -71,4 +71,4 @@ This project is for educational and research purposes only. It does not provide 
 
 ## 👨‍💻 Author
 
-Developed by **Your Name**
+Developed by **Harsh Verma**
